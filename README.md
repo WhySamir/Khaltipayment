@@ -4,7 +4,7 @@ A modern payment gateway integration demonstrating the implementation of eSewa a
 
 ## Overview
 
-This project showcases a seamless integration of popular Nepali payment gateways using Next.js and TypeScript. It features a clean, responsive interface and implements secure payment processing using Server Actions.
+This project showcases a seamless integration of popular Nepali payment gateways using Next.js and TypeScript. It features a clean, responsive interface and implements secure payment processing using API routes.
 
 ## Live Demo
 
@@ -15,7 +15,7 @@ Experience the payment gateway integration in action:
 
 - eSewa payment integration
 - Khalti payment integration
-- Server Actions for secure payment processing
+- API routes for secure payment processing
 - TypeScript implementation
 - Responsive design
 - Error handling and validation
