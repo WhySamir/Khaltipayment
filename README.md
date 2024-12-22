@@ -1,6 +1,6 @@
 # Next.js Payment Gateway Integration
 
-A modern payment gateway integration demonstrating the implementation of eSewa and Khalti payment services in Next.js 14 with Server Actions.
+A modern payment gateway integration demonstrating the implementation of eSewa and Khalti payment services in Next.js 14 with API Routes.
 
 ## Overview
 
